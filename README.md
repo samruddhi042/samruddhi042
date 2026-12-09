@@ -1,11 +1,5 @@
 <!-- Profile README · samruddhi042 · All decorative assets are stored locally. -->
-<div align="center">
-  <img src="assets/hero.svg" alt="Samruddhi Chavan | Software Engineering, AI/ML and Data Science | VIT Pune, 2028" width="100%" />
-  <br/><br/>
-  <a href="https://www.linkedin.com/in/samruddhichavan2804/"><img src="assets/linkedin.svg" alt="LinkedIn" height="34" /></a>
-  <a href="https://github.com/samruddhi042?tab=repositories"><img src="assets/github.svg" alt="GitHub repositories" height="34" /></a>
-  <a href="https://github.com/samruddhi042#contribution-activity"><img src="assets/activity.svg" alt="GitHub contribution activity" height="34" /></a>
-</div>
+
 
 <h2><img src="assets/parrot-wave.gif" width="30" alt="" /> &nbsp; Hello, I'm Samruddhi!</h2>
 
