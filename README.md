@@ -19,7 +19,7 @@ My interests span software development, applied AI, retrieval systems and roboti
 <tbody>
 <tr><td><b>01&nbsp; Programming</b></td><td><code>Python</code> <code>C</code> <code>C++</code> <code>SQL</code> <code>JavaScript</code> <code>R (basic)</code><br/>Data structures & algorithms · OOP · DBMS</td></tr>
 <tr><td><b>02&nbsp; Software engineering</b></td><td><code>FastAPI</code> <code>Flask</code> <code>React.js</code> <code>Node.js</code> <code>Express.js</code><br/>REST APIs · Backend development · Full-stack development</td></tr>
-<tr><td><b>03&nbsp; AI & deep learning</b></td><td><code>PyTorch</code> <code>TensorFlow</code> <code>Keras</code> <code>Scikit-learn</code><br/>CNNs · Transformers · NLP · Computer vision · Model evaluation</td></tr>
+<tr><td><b>03&nbsp; AI & deep learning</b></td><td><code>PyTorch</code> <code>TensorFlow</code> <code>Keras</code> <code>Scikit-learn</code><br/>CNNs · RNNs · Transformers · NLP · Computer vision · Model evaluation</td></tr>
 <tr><td><b>04&nbsp; LLM engineering</b></td><td><code>Gemini API</code> <code>LangGraph</code> <code>FAISS</code> <code>Sentence Transformers</code><br/>AI agents · RAG · Prompt engineering · Tool calling · Structured outputs · Semantic search · Vector embeddings</td></tr>
 <tr><td><b>05&nbsp; Data science</b></td><td><code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code> <code>Seaborn</code> <code>Power BI</code> <code>Streamlit</code><br/>EDA · Data cleaning · Statistical visualization · Sentiment analysis</td></tr>
 <tr><td><b>06&nbsp; Databases</b></td><td><code>MySQL</code> <code>MongoDB</code> <code>SQLite</code> <code>Neo4j</code><br/>Relational schema design · SQL queries · Knowledge graphs</td></tr>
