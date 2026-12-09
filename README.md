@@ -52,7 +52,9 @@ My interests span software development, applied AI, retrieval systems and roboti
 <div align="center">
   <img src="assets/tech-banner.png" alt="Decorative technology collage" width="100%" />
   <br/><br/>
-  <img src="assets/parrot-github.gif" width="60" alt="Animated GitHub parrot" />
+  <img src="assets/parrot-github.gif" width="60" alt="Animated GitHub parrot" /> 
+  <img src="assets/parrot-code.gif" width="40" alt="" />
+  <img src="assets/parrot-wave.gif" width="40" alt="" />
   <br/>
   <b>Always learning. Always building.</b>
   <br/>
