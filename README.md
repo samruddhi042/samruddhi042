@@ -1,7 +1,7 @@
 <!-- Profile README · samruddhi042 · All decorative assets are stored locally. -->
 
 
-<h2><img src="assets/parrot-wave.gif" width="30" alt="" /> &nbsp; Hello, I'm Samruddhi!</h2>
+<h1><img src="assets/parrot-wave.gif" width="30" alt="" /> &nbsp; Hello, I'm Samruddhi!</h1>
 
 I'm a Computer Science Engineering undergraduate majoring in Data Science at **Vishwakarma Institute of Technology, Pune**. I enjoy building software that combines reliable backend systems, machine learning and intelligent interfaces.
 
