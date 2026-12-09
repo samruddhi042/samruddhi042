@@ -50,9 +50,9 @@ My interests span software development, applied AI, retrieval systems and roboti
 - Learning through research, experimentation and collaboration.
 
 <div align="center">
-  <br/><br/>
-  <img src="assets/parrot-github.gif" width="60" alt="Animated GitHub parrot" /> 
+  <br/><br/> 
   <img src="assets/parrot-code.gif" width="60" alt="" />
+  <img src="assets/parrot-github.gif" width="60" alt="Animated GitHub parrot" />
   <img src="assets/parrot-wave.gif" width="60" alt="" />
   <br/>
   <b>Always learning. Always building.</b>
