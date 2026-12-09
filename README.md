@@ -1,7 +1,7 @@
 <!-- Profile README · samruddhi042 · All decorative assets are stored locally. -->
 
 
-<h1><img src="assets/parrot-wave.gif" width="30" alt="" /> &nbsp; Hello, I'm Samruddhi!</h1>
+<h1><img src="assets/parrot-wave.gif" width="40" alt="" /> &nbsp; Hello, I'm Samruddhi!</h1>
 
 I'm a Computer Science Engineering undergraduate majoring in Data Science at **Vishwakarma Institute of Technology, Pune**. I enjoy building software that combines reliable backend systems, machine learning and intelligent interfaces.
 
@@ -12,7 +12,7 @@ My interests span software development, applied AI, retrieval systems and roboti
 <tr><td><b>03 / RESEARCH</b><br/>Applied AI, experimentation and technical writing.</td><td><b>04 / ROBOTICS</b><br/>ROS 2, embedded systems and real-time communication.</td></tr>
 </table>
 
-<h2><img src="assets/parrot-code.gif" width="30" alt="" /> &nbsp; Technical toolkit</h2>
+<h2><img src="assets/parrot-code.gif" width="40" alt="" /> &nbsp; Technical toolkit</h2>
 
 <table>
 <thead><tr><th align="left">Domain</th><th align="left">Technologies & concepts</th></tr></thead>
@@ -52,7 +52,7 @@ My interests span software development, applied AI, retrieval systems and roboti
 <div align="center">
   <img src="assets/tech-banner.png" alt="Decorative technology collage" width="100%" />
   <br/><br/>
-  <img src="assets/parrot-github.gif" width="56" alt="Animated GitHub parrot" />
+  <img src="assets/parrot-github.gif" width="60" alt="Animated GitHub parrot" />
   <br/>
   <b>Always learning. Always building.</b>
   <br/>
